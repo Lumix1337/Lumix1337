@@ -38,6 +38,7 @@
 | **[Telegram AI Bot](https://github.com/Lumix1337/telegram-ai-bot)** | Telegram bot with AI features | <img src="https://skillicons.dev/icons?i=nodejs,ts" height="30" /> |
 | **[Easytap AI](https://github.com/Lumix1337/easytap-ai-frontend)** | Easytap AI designed for solve problems that connected with unemployment | <img src="https://skillicons.dev/icons?i=react,ts,tailwindcss" height="30" /> |
 | **[MedPrice](https://github.com/Lumix1337/med-service-price)** | MedPrice medical services aggregator | <img src="https://skillicons.dev/icons?i=react,ts,tailwindcss" height="30" /> |
+| **[TazaVision](https://github.com/Lumix1337/taza-vision)** | TazaVision platform that helps people to improve ecology | <img src="https://skillicons.dev/icons?i=react,ts,python" height="30" /> |
 
 ---
 
