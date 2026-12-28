@@ -15,7 +15,7 @@
 
 - ⚙️ Primary stack: Java/SpringBoot & React/NextJS.
 - 🔭 Deepening my knowledge in API optimization and architecture.
-- 🏆 Achievements: **II Place** in Auyl Hackathon
+- 🏆 Achievements: **II Place** in Auyl Hackathon, **II Place** in AI SPRINT HACKATHON
 - 📫 How to reach me: **[olzagula@gmail.com](mailto:olzagula@gmail.com)**
 
 ---
